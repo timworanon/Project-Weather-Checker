@@ -1,0 +1,111 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Full screen */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Gradient แบบในรูป */
+  background: linear-gradient(180deg, #8ec5fc, #e0c3fc);
+}
+
+/* App container */
+.app {
+  width: 100%;
+  max-width: 380px;
+  min-height: 500px;
+  border-radius: 30px;
+  padding: 25px;
+  background: linear-gradient(180deg, #8ec5fc, #e0c3fc);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: white;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Search */
+.search-box {
+  display: flex;
+  gap: 10px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-box button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: white;
+  color: #6a5acd;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #f0f0f0;
+}
+
+/* Weather Center */
+.weather {
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.city {
+  font-size: 24px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.icon {
+  font-size: 80px;
+  margin: 15px 0;
+}
+
+.temp {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.desc {
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+/* Details */
+.details {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .app {
+    border-radius: 0;
+    height: 100vh;
+  }
+}
